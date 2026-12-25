@@ -1,89 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kids Mart - Online Kids Shopping</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Mart - Online Kids Store</title>
+    <meta name="description" content="Shop kids toys, clothes and baby products at Kids Mart.">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>🧸 Kids Mart</h1>
-    <p>Little Things, Big Smiles!</p>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#shop">Shop</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+    <!-- HEADER -->
+    <header>
+        <h1>🧸 Kids Mart</h1>
+        <p>Little Things, Big Smiles!</p>
 
-  <section id="home" class="hero">
-    <h2>Welcome to Kids Mart</h2>
-    <p>Discover toys, clothes and baby products.</p>
-    <a href="#shop" class="btn">Shop Now</a>
-  </section>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-  <section id="shop">
-    <h2>Our Products</h2>
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <h2>Welcome to Kids Mart</h2>
+        <p>Discover Amazing Toys, Clothes & Baby Products</p>
+        <a href="#shop" class="btn">Shop Now</a>
+    </section>
 
-    <div class="products">
+    <!-- SHOP SECTION -->
+    <section id="shop">
+        <h2>Our Products</h2>
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=400" alt="Teddy Bear">
-        <h3>Teddy Bear</h3>
-        <p>Rs. 1,500</p>
-        <button onclick="orderProduct('Teddy Bear')">Order Now</button>
-      </div>
+        <div class="products">
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=400" alt="Kids Toy">
-        <h3>Kids Toys</h3>
-        <p>Rs. 1,200</p>
-        <button onclick="orderProduct('Kids Toys')">Order Now</button>
-      </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=500" alt="Teddy Bear">
+                <h3>Teddy Bear</h3>
+                <p>Rs. 1,500</p>
+                <button onclick="orderProduct('Teddy Bear')">Order Now</button>
+            </div>
 
-      <div class="product">
-        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400" alt="Kids Clothes">
-        <h3>Kids Clothes</h3>
-        <p>Rs. 2,000</p>
-        <button onclick="orderProduct('Kids Clothes')">Order Now</button>
-      </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=500" alt="Kids Toys">
+                <h3>Kids Toys</h3>
+                <p>Rs. 1,200</p>
+                <button onclick="orderProduct('Kids Toys')">Order Now</button>
+            </div>
 
-    </div>
-  </section>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500" alt="Kids Clothes">
+                <h3>Kids Clothes</h3>
+                <p>Rs. 2,000</p>
+                <button onclick="orderProduct('Kids Clothes')">Order Now</button>
+            </div>
 
-  <section id="about">
-    <h2>About Kids Mart</h2>
-    <p>
-      Kids Mart is your online shopping destination
-      for kids toys, clothes and baby products.
-      We bring happiness to every child.
-    </p>
-  </section>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500" alt="Kids Bag">
+                <h3>Kids School Bag</h3>
+                <p>Rs. 1,800</p>
+                <button onclick="orderProduct('Kids School Bag')">Order Now</button>
+            </div>
 
-  <section id="contact">
-    <h2>Contact Us</h2>
-    <p>Email: hello@kidsmart.example</p>
-    <p>Location: Pakistan</p>
-  </section>
+        </div>
+    </section>
 
-  <footer>
-    <p>© 2026 Kids Mart. All Rights Reserved.</p>
-  </footer>
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Kids Mart</h2>
+        <p>
+            Kids Mart is your favourite online shopping store
+            for kids toys, clothes, baby care products and accessories.
+            We provide quality products at affordable prices.
+        </p>
+    </section>
 
-  <script>
-    function orderProduct(product) {
-      const phone = "923001234567";
-      const message = "Hello Kids Mart! I want to order " + product;
-      window.open(
-        "https://wa.me/" + phone + "?text=" +
-        encodeURIComponent(message),
-        "_blank"
-      );
-    }
-  </script>
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@kidsmart.example</p>
+        <p>Location: Pakistan</p>
+        <p>WhatsApp: +92 300 1234567</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>🧸 Kids Mart</h3>
+        <p>Little Things, Big Smiles!</p>
+        <p>© 2026 Kids Mart. All Rights Reserved.</p>
+    </footer>
+
+    <!-- WHATSAPP ORDER SCRIPT -->
+    <script>
+        function orderProduct(product) {
+
+            // Replace with your own WhatsApp number
+            const phone = "923001234567";
+
+            const message =
+                "Hello Kids Mart! I want to order: " + product;
+
+            const url =
+                "https://wa.me/" + phone +
+                "?text=" + encodeURIComponent(message);
+
+            window.open(url, "_blank");
+        }
+    </script>
 
 </body>
 </html>
