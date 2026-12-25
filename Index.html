@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Mart - Online Kids Shopping</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🧸 Kids Mart</h1>
+    <p>Little Things, Big Smiles!</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Welcome to Kids Mart</h2>
+    <p>Discover toys, clothes and baby products.</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </section>
+
+  <section id="shop">
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=400" alt="Teddy Bear">
+        <h3>Teddy Bear</h3>
+        <p>Rs. 1,500</p>
+        <button onclick="orderProduct('Teddy Bear')">Order Now</button>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=400" alt="Kids Toy">
+        <h3>Kids Toys</h3>
+        <p>Rs. 1,200</p>
+        <button onclick="orderProduct('Kids Toys')">Order Now</button>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400" alt="Kids Clothes">
+        <h3>Kids Clothes</h3>
+        <p>Rs. 2,000</p>
+        <button onclick="orderProduct('Kids Clothes')">Order Now</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Kids Mart</h2>
+    <p>
+      Kids Mart is your online shopping destination
+      for kids toys, clothes and baby products.
+      We bring happiness to every child.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: hello@kidsmart.example</p>
+    <p>Location: Pakistan</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Kids Mart. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function orderProduct(product) {
+      const phone = "923001234567";
+      const message = "Hello Kids Mart! I want to order " + product;
+      window.open(
+        "https://wa.me/" + phone + "?text=" +
+        encodeURIComponent(message),
+        "_blank"
+      );
+    }
+  </script>
+
+</body>
+</html>
